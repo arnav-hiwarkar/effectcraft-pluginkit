@@ -19,7 +19,7 @@ effectcraft-effects = { workspace = true }
 effectcraft-render = { workspace = true }
 effectcraft-keyframe = { workspace = true }
 wgpu = { workspace = true, features = ["naga-ir"] }
-naga = { version = "30.0.1", features = ["wgsl-in"] }
+naga = { version = "31.0.1", features = ["wgsl-in"] }
 bytemuck = { workspace = true }
 log = { workspace = true }
 rayon = { workspace = true }
